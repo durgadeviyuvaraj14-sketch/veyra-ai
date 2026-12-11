@@ -48,3 +48,24 @@ Prototype / Under Development
 License
 
 To be determined.
+
+Security Assessment — Initial Findings
+
+The application has undergone an initial source-code security review.
+
+Observations
+- No hardcoded Groq API key was identified during the source review.
+- User-provided API keys are stored in browser Local Storage as part of the application state.
+- API keys are not encrypted at rest.
+- API keys are excluded from application backups.
+- User messages and enabled personal context may be transmitted to external AI providers.
+- The application supports local Demo and WebLLM modes.
+
+Known Limitations
+- No backend authentication system.
+- No native Android secure credential storage.
+- No biometric or PIN-based application protection in the current prototype.
+- Browser Local Storage requires additional security protections.
+
+Assessment Status
+Initial source-code review completed. Further dynamic testing and remediation are pending.
